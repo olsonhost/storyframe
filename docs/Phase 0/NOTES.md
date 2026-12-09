@@ -13,3 +13,12 @@
     - Directory structure matches `0 - concept.md` section 13.
     - `bin/storyframe` script and `pyproject.toml` are currently missing (planned for Phase 1).
 - **Next Step:** Propose disposable CLI probes for Gemini 3 experiment.
+
+## 2026-12-09 — Database Initialization
+- **Infrastructure:** Initialized `storyframe` database on DigitalOcean managed MySQL.
+- **Implementation:** Created `scripts/create_storyframe_db.php`.
+    - Supported modes: default (initialize), `--dry-run`, and `--verify`.
+    - Verified connectivity with TLS using `ca-certificate.crt`.
+- **Schema:** Created 12 tables: `projects`, `books`, `alignments`, `scenes`, `shots`, `assets`, `asset_references`, `shot_assets`, `images`, `jobs`, `job_attempts`, and `usage_ledger`.
+- **Data:** Idempotently inserted the initial 'lorelei' project record.
+- **Verification:** Successfully ran `--verify` and idempotency tests. Server version confirmed as 8.4.11.

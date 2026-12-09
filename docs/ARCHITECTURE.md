@@ -3,13 +3,13 @@
 Status: Proposed baseline, not an implementation report.
 
 ## Components
-Python CLI; SQLite project-local persistence; filesystem artifacts; YAML configuration; environment-provided secrets; pluggable AI text, alignment, image and inspection adapters; FFmpeg renderer. Exact dependencies and versions are selected during implementation.
+Python CLI; DigitalOcean managed MySQL persistence; filesystem artifacts; YAML configuration; environment-provided secrets; pluggable AI text, alignment, image and inspection adapters; FFmpeg renderer. Exact dependencies and versions are selected during implementation.
 
 ## Data flow
 Import manuscript + narration → normalize and align → analyze canon and scenes → resolve approved visual assets → plan timed shots → compile prompts → authorize jobs → generate/version images → inspect/approve → render.
 
 ## Core entities
-Projects, books, alignment artifacts, scenes, timeline shots, visual assets, asset revisions/references, jobs, attempts, generated images, approvals and usage ledger. Timeline shots and image versions are separate so reuse is possible. Detailed schema deferred to Phase 1 and later migrations.
+Projects, books, alignment artifacts, scenes, timeline shots, visual assets, asset revisions/references, jobs, attempts, generated images, approvals and usage ledger. Timeline shots and image versions are separate so reuse is possible. Initial schema implemented in Phase 0.
 
 ## Invariants
 - Stable IDs and integer millisecond boundaries; complete non-overlapping timeline.

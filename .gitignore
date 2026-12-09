@@ -1,0 +1,57 @@
+# Environment variables
+.env
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+/tmp/
+/temp/
+
+# Dependencies
+/vendor/
+/node_modules/
+/dist/
+/work/
+# PHP specific
+composer.phar
+.php_cs.cache
+.phpunit.result.cache
+
+# Large files
+*.webm
+*.mp4
+*.mp3
+*.wav
+*.mp3.[0-9]*
+*.md.[0-9]*
+*.mkv
+*.avi
+*.mov
+*.flv
+*.wmv
+*.mpeg
+*.mpg
+*.m4v
+*.3gp
+*.3g2
+*.ogg
+*.ogv
+*.ts
+*.m2ts
+*.mxf
+*.vob
+*.f4v
+*.f4p
+*.f4a
+*.f4b
+

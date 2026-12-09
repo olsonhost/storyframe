@@ -12,4 +12,12 @@ Initial entries are proposed baselines from the concept discussion; confirm or a
 | D006 | Proposed | Five-minute pilot before full production | Validate quality, cost and human effort |
 | D007 | Proposed | Separate timeline shots from generated images | Allow deliberate reuse |
 
+| D008 | 2026-12-09 | Approved | Use DigitalOcean managed MySQL database instead of SQLite | Scalability and leverage existing infrastructure | D001 (partial) |
+| D009 | 2026-12-09 | Approved | Single database environment without separate dev/prod | Simplified initial development for Phase 0/1 | |
+| D010 | 2026-12-09 | Approved | Use PHP for database initialization utilities | Leveraging existing reference scripts from AtomicFlix | |
+| D011 | 2026-12-09 | Approved | Initial schema consists of twelve tables | Comprehensive coverage for projects, books, assets, jobs, and accounting | |
+| D012 | 2026-12-09 | Approved | Database initialization moved from Phase 1 to Phase 0 | Essential prerequisite for asset and job tracking | |
+| D013 | 2026-12-09 | Approved | CLI-driven application architecture | Efficiency and automation focus | D001 |
+| D014 | 2026-12-09 | Approved | Reference scripts are not dependencies | AtomicFlix code is for reference only | |
+
 For significant changes append an entry with date, status, context, alternatives, rationale, consequences and superseded decision ID if applicable. Do not silently replace historical decisions.

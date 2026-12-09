@@ -1,0 +1,26 @@
+:start
+LAYOUT "fullscreen_text"
+IMAGE "/api/atomic-games/assets/haunted-door.jpg"
+TITLE "The Old House"
+TEXT "The front door is slightly open."
+
+CHOICE "Open the door" openDoor
+CHOICE "Run away" finish
+WAITCHOICE
+
+:openDoor
+TEXT "The door opens by itself."
+SET score 0
+ADD score 1
+IF_EQ score 1 survived
+GOTO finish
+
+:survived
+TEXT "You survived the doorway."
+WAITKEY lastKey
+GOTO finish
+
+:finish
+TITLE "The End"
+TEXT "Thanks for playing."
+END
