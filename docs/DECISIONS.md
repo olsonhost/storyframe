@@ -19,5 +19,8 @@ Initial entries are proposed baselines from the concept discussion; confirm or a
 | D012 | 2026-12-09 | Approved | Database initialization moved from Phase 1 to Phase 0 | Essential prerequisite for asset and job tracking | |
 | D013 | 2026-12-09 | Approved | CLI-driven application architecture | Efficiency and automation focus | D001 |
 | D014 | 2026-12-09 | Approved | Reference scripts are not dependencies | AtomicFlix code is for reference only | |
+| D015 | 2026-12-10 | Approved | Source Import moved from Phase 2 to Phase 0 | Essential for production inventory and planning | |
+| D016 | 2026-12-10 | Approved | Python as primary language for project logic | Reusability, library support (PyYAML, mysql-connector) | |
+| D017 | 2026-12-10 | Approved | Deterministic whitespace-based word count | Consistent metrics across manuscripts | |
 
 For significant changes append an entry with date, status, context, alternatives, rationale, consequences and superseded decision ID if applicable. Do not silently replace historical decisions.

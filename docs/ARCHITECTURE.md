@@ -26,5 +26,8 @@ Capability discovery/configuration, request submission, status retrieval where s
 ## Rendering defaults
 1920×1080, 16:9, H.264 MP4, 24 fps, stills, hard cuts, existing narration, no added music; configurable. Final render rejects unresolved shots. Preserve narration source; mux or encode as required.
 
-## Open questions
-Provider availability and consistency; alignment limits; actual per-image costs; supported output sizes; exact schema and Python tooling. Phase 0 resolves feasibility, not all architectural details.
+## Implementation Status (Phase 0)
+- **Database:** MySQL 8.4 on DigitalOcean, TLS-secured.
+- **Python Package:** `storyframe` package located in `src/`.
+- **Importer:** Generic source material importer supporting YAML manifests and SHA-256 change detection.
+- **Media Processing:** FFprobe integrated for audio metadata extraction.

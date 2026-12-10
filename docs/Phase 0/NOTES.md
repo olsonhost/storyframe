@@ -22,3 +22,23 @@
 - **Schema:** Created 12 tables: `projects`, `books`, `alignments`, `scenes`, `shots`, `assets`, `asset_references`, `shot_assets`, `images`, `jobs`, `job_attempts`, and `usage_ledger`.
 - **Data:** Idempotently inserted the initial 'lorelei' project record.
 - **Verification:** Successfully ran `--verify` and idempotency tests. Server version confirmed as 8.4.11.
+
+## 2026-12-10 — Source Material Import
+- **Infrastructure:** Implemented `storyframe` Python package in `src/`.
+    - Dependencies: `PyYAML`, `mysql-connector-python`, `python-dotenv`.
+    - Secure TLS database connection module with identity verification.
+    - Manifest loading and validation logic.
+    - Manuscript inspection (word counts, checksums).
+    - Audiobook inspection (FFprobe duration, codec, etc.).
+- **CLI Commands:**
+    - `python -m storyframe import lorelei` (supports `--dry-run`, `--verify`).
+    - `python -m storyframe status lorelei` (inventory report).
+- **Import Results:**
+    - Successfully registered 6 books for project `lorelei`.
+    - Total word count: 86,473 words.
+    - Total duration: 09:34:54.
+- **Verification:**
+    - SHA-256 checksums verified for all source files.
+    - Repeated import verified as idempotent.
+    - Dry-run mode verified to perform no writes.
+- **Notes:** Source import functionality brought forward from Phase 2.

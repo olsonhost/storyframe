@@ -1,0 +1,44 @@
+﻿manifest_version: 1
+
+project:
+  slug: lorelei
+  name: Lorelei
+  language: en
+  description: Illustrated audiobook production
+
+books:
+  - sequence: 1
+    slug: moving-day
+    title: Moving Day
+    manuscript: manuscripts/01-moving-day.md
+    audio: audio/01-moving-day.mp3
+
+  - sequence: 2
+    slug: savant
+    title: Savant
+    manuscript: manuscripts/02-savant.md
+    audio: audio/02-savant.mp3
+
+  - sequence: 3
+    slug: psyche
+    title: Psyche
+    manuscript: manuscripts/03-psyche.md
+    audio: audio/03-psyche.mp3
+
+  - sequence: 4
+    slug: womp-womp
+    title: Womp Womp
+    manuscript: manuscripts/04-womp-womp.md
+    audio: audio/04-womp-womp.mp3
+
+  - sequence: 5
+    slug: the-proxy
+    title: The Proxy
+    manuscript: manuscripts/05-the-proxy.md
+    audio: audio/05-the-proxy.mp3
+
+  - sequence: 6
+    slug: showdown
+    title: Showdown
+    manuscript: manuscripts/06-showdown.md
+    audio: audio/06-showdown.mp3
