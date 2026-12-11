@@ -31,3 +31,5 @@ Capability discovery/configuration, request submission, status retrieval where s
 - **Python Package:** `storyframe` package located in `src/`.
 - **Importer:** Generic source material importer supporting YAML manifests and SHA-256 change detection.
 - **Media Processing:** FFprobe integrated for audio metadata extraction.
+- **Image Generation:** Reusable provider-independent framework with Google Gemini integration.
+- **Accounting:** Token-based cost estimation and usage tracking via `usage_ledger`.

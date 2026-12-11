@@ -1,3 +1,5 @@
 PyYAML
 mysql-connector-python
 python-dotenv
+google-genai
+Pillow

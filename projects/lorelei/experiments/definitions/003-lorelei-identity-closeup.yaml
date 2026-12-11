@@ -1,0 +1,101 @@
+experiment_version: 1
+
+project: lorelei
+
+slug: 003-lorelei-identity-closeup
+
+name: Lorelei Character Identity Test
+
+description: >
+  Establish whether Gemini can faithfully reproduce
+  Lorelei's appearance using multiple reference images.
+
+provider: gemini
+
+model: gemini-3-pro-image
+
+references:
+  - path: assets/references/lorelei/portrait.jpg
+    label: Lorelei facial identity
+
+  - path: assets/references/lorelei/profile.jpg
+    label: Lorelei side profile
+
+  - path: assets/references/lorelei/three-quarter.png
+    label: Lorelei three-quarter appearance
+
+  - path: assets/references/lorelei/full-body.jpg
+    label: Lorelei physique and proportions
+
+prompt: |
+  Create a photorealistic cinematic still of Lorelei, portrayed by the woman in the supplied reference photographs.
+  
+  CHARACTER IDENTITY — HIGHEST PRIORITY
+  
+  The photographs of the real woman are the authoritative references for Lorelei's physical identity. Preserve her distinctive facial structure, eyes, nose, lips, complexion, hair, physique, proportions and recognizable individual characteristics.
+  
+  She is a slender young woman of mixed Hispanic and African-American heritage, with a distinctive, attractive appearance and a mischievous, slightly dangerous attitude.
+  
+  Do not substitute a generic attractive woman. Do not exaggerate, idealize or substantially alter her facial features, ethnicity, physique or distinguishing characteristics.
+  
+  The finished image should look like a photograph of the same actress playing Lorelei in a motion picture.
+  
+  COSTUME AND CHARACTER APPEARANCE
+  
+  Lorelei is dressed in her established superhero costume, which consists of black leather capri pants, a black leather half-top exposing her bare midriff, black leather fingerless gloves, and a black leather superhero eye mask. The mask leaves her eyes, nose, mouth and lower facial features clearly visible.
+  
+  Her accessories include a black utility belt equipped with a police radio and various small, understated superhero utility items. She wears lightweight, low-rise black boots and has a criminal probation ankle monitor secured around one ankle.
+  
+  Her only jewelry is a delicate gold chain around her neck with a thin gold Christian cross pendant.
+  
+  The costume is distinctive but practical, reflecting her rebellious streetwise personality. Avoid elaborate armor, oversized accessories, capes, excessive embellishments or futuristic technology inconsistent with 1987.
+  
+  Where supplied, the existing superhero renderings illustrate Lorelei's established costume, accessories, visual personality and character design.
+  
+  Use these renderings as supplementary character design references. If they differ from the actual photographs in facial identity or physical proportions, prioritize the actual photographs. If they differ from the explicit costume description above, prioritize the written costume description.
+  
+  Any cartoon references are provided for character design and costume information only. Do not reproduce their illustration style or exaggerated anatomy.
+  
+  Preserve the established character design rather than inventing a new superhero costume.
+  
+  SCENE
+  
+  Lorelei is standing on a city rooftop at night in 1987, looking directly toward the camera with a confident, mischievous expression that suggests she is contemplating something mildly dangerous.
+  
+  She is wearing her established superhero costume as described above, regardless of the clothing worn in the original reference photographs.
+
+  The city skyline and atmospheric neon lights are visible behind her.
+  
+  CINEMATOGRAPHY
+  
+  Create a cinematic head-and-shoulders close-up of Lorelei, framed from the upper chest to just above her head.
+  
+  Her face is the primary subject of the composition. Render her facial features with exceptional precision and photographic detail, using the supplied photographs as the authoritative visual references.
+  
+  Preserve the individual facial geometry shown in the photographs rather than interpreting the written physical description as an invitation to invent a new face.
+  
+  Preserve natural facial asymmetry, distinctive facial proportions, eye shape, nose shape, lips, cheekbones, jawline and natural skin texture.
+  
+  Do not beautify, idealize, reshape or apply glamour retouching to her face.
+  
+  Her black leather superhero eye mask and delicate gold cross pendant are visible.
+  
+  She looks directly toward the camera with a subtle, mischievous smile.
+  
+  Use soft cinematic lighting across her face, with atmospheric neon city lights and a slightly out-of-focus 1987 rooftop environment behind her.
+  
+  The lighting must allow her facial characteristics to remain clearly visible. Avoid deep facial shadows or excessive colored lighting across her face.
+  
+  Realistic cinematic photography, subtle analog film grain and the aesthetic of a late-1980s science-fiction action film.
+  
+  Produce a single 16:9 widescreen cinematic still.
+  
+  No text, captions, borders, collage or cartoon rendering.
+
+parameters:
+  aspect_ratio: "16:9"
+  image_size: "2K"
+
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.50

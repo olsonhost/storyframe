@@ -22,5 +22,8 @@ Initial entries are proposed baselines from the concept discussion; confirm or a
 | D015 | 2026-12-10 | Approved | Source Import moved from Phase 2 to Phase 0 | Essential for production inventory and planning | |
 | D016 | 2026-12-10 | Approved | Python as primary language for project logic | Reusability, library support (PyYAML, mysql-connector) | |
 | D017 | 2026-12-10 | Approved | Deterministic whitespace-based word count | Consistent metrics across manuscripts | |
+| D018 | 2026-12-11 | Approved | Use Google Gemini as initial image generation provider | Multimodal capabilities, competitive pricing, official Python SDK | D002 |
+| D019 | 2026-12-11 | Approved | Use `google-genai` Python SDK for Gemini integration | Official and documented SDK for Gemini models | |
+| D020 | 2026-12-11 | Approved | Use Decimal for monetary and cost calculations | Precision and compliance with accounting requirements | |
 
 For significant changes append an entry with date, status, context, alternatives, rationale, consequences and superseded decision ID if applicable. Do not silently replace historical decisions.

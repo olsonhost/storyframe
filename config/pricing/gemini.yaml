@@ -1,0 +1,24 @@
+# Gemini Image Generation Pricing
+# Date: 2026-12-11
+# Source: https://aistudio.google.com/docs/pricing
+
+gemini-3-pro-image:
+  input_token_rate: 0.50 # per 1M tokens
+  output_image_token_rate: 60.00 # per 1M tokens
+  currency: USD
+  verification_date: "2026-12-11"
+  source_url: "https://aistudio.google.com/docs/pricing"
+
+gemini-3.1-flash-image:
+  input_token_rate: 0.50 # per 1M tokens
+  output_image_token_rate: 60.00 # per 1M tokens
+  currency: USD
+  verification_date: "2026-12-11"
+  source_url: "https://aistudio.google.com/docs/pricing"
+
+gemini-3.1-flash-lite-image:
+  input_token_rate: 0.25 # per 1M tokens
+  output_image_token_rate: 30.00 # per 1M tokens
+  currency: USD
+  verification_date: "2026-12-11"
+  source_url: "https://aistudio.google.com/docs/pricing"

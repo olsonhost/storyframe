@@ -23,22 +23,19 @@
 - **Data:** Idempotently inserted the initial 'lorelei' project record.
 - **Verification:** Successfully ran `--verify` and idempotency tests. Server version confirmed as 8.4.11.
 
-## 2026-12-10 — Source Material Import
-- **Infrastructure:** Implemented `storyframe` Python package in `src/`.
-    - Dependencies: `PyYAML`, `mysql-connector-python`, `python-dotenv`.
-    - Secure TLS database connection module with identity verification.
-    - Manifest loading and validation logic.
-    - Manuscript inspection (word counts, checksums).
-    - Audiobook inspection (FFprobe duration, codec, etc.).
+## 2026-12-11 — Image Generation Experiments Infrastructure
+- **Infrastructure:** Implemented reusable experiment framework in `src/storyframe/`.
+    - **Provider:** Google Gemini integration using `google-genai` SDK.
+    - **Abstractions:** `ImageProvider`, `GenerationRequest`, `GenerationResult`.
+    - **Experiment Runner:** YAML-based definitions, offline validation, cost estimation.
+    - **Accounting:** Token-based pricing and usage tracking in `usage_ledger`.
 - **CLI Commands:**
-    - `python -m storyframe import lorelei` (supports `--dry-run`, `--verify`).
-    - `python -m storyframe status lorelei` (inventory report).
-- **Import Results:**
-    - Successfully registered 6 books for project `lorelei`.
-    - Total word count: 86,473 words.
-    - Total duration: 09:34:54.
+    - `python -m storyframe experiment validate/run/list/show`.
+    - `python -m storyframe usage lorelei`.
 - **Verification:**
-    - SHA-256 checksums verified for all source files.
-    - Repeated import verified as idempotent.
-    - Dry-run mode verified to perform no writes.
-- **Notes:** Source import functionality brought forward from Phase 2.
+    - 6/6 automated tests passing for experiments.
+    - Verified `001-lorelei-portrait` dry-run ($0.0738 estimated cost).
+- **Findings:**
+    - Gemini 3 models support `aspect_ratio` and `image_size` parameters.
+    - Reference images are handled multimodal via `Part.from_bytes`.
+    - Typo detected in user's experiment YAML (three-quarter.jpg vs .png).

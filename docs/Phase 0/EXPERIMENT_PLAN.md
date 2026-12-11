@@ -1,8 +1,16 @@
 # Experiment Plan: Visual Consistency — StoryFrame Phase 0
 
-**Status:** Proposed
+**Status:** Implementation Complete / Live Verification Pending
 **Owner:** Junie / User
 **Objective:** Evaluate character and asset consistency across independent generation requests using primary API candidates.
+
+## 0. Implementation Status
+
+The reusable image-generation experiment framework has been implemented.
+- **Initial Provider:** Google Gemini (`gemini-3.1-flash-image`, `gemini-3-pro-image`).
+- **Framework:** Provider-independent abstraction with YAML-based experiment definitions.
+- **Validation:** Offline validation, cost estimation, and reference image verification.
+- **Storage:** Local output storage with database tracking in `jobs`, `job_attempts`, `images`, and `usage_ledger`.
 
 ## 1. Scope and Subjects
 
