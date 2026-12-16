@@ -593,7 +593,7 @@ Grant suddenly turned away from the hood and raised his voice over the ambulance
 
 Behind the clown mask, Lorelei leaned closer to the window. Grant looked back at the cruiser and caught her watching him. She immediately sat back against the seat, folded her arms as much as the handcuffs allowed, and looked in the opposite direction. She didn't care. Not even a little.
 
-"Fuck Blackrush," she said to herself.
+"Screw Blackrush," she said to herself.
 
 "And Ebony," she said to herself.
 
@@ -1842,11 +1842,11 @@ Blackrush turned.
 
 "Training. Discipline. Repetition. That's how powers work."
 
-"Bullshit."
+"Bull crap."
 
 "Excuse me?"
 
-"Discipline and training are bullshit if you don't want the thing you're training for."
+"Discipline and training are bull crap if you don't want the thing you're training for."
 
 Blackrush stared at her. "Where did you hear that?"
 
@@ -2181,7 +2181,7 @@ Lorelei peered over the parapet. The figure opened the rear of the truck. "Veget
 
 She disappeared over the side.
  
-Blackrush closed his eyes. "Three words." He followed. "Observe and report." By the time he reached the second flight, Lorelei was already in the alley. "Three fucking words."
+Blackrush closed his eyes. "Three words." He followed. "Observe and report." By the time he reached the second flight, Lorelei was already in the alley. "Three frickin' words."
 
 ***
 
@@ -2731,7 +2731,7 @@ Stebner began erasing the equations. Fast. "Womp. Womp. Womp," Stebner repeated.
 
 Junior smiled slightly.
 
-Stebner erased harder. "Womp fucking womp."
+Stebner erased harder. "Womp fricking womp."
 
 ***
 
@@ -3139,7 +3139,7 @@ She reached up. One strand lifted. She watched it. "Okay."
 
 Another joined it. Lorelei concentrated. Nothing happened. She frowned, tried harder, but the strands fell.
 
-"Fuck you too."
+"Screw you too."
 
 She rolled onto her side. That was the problem. Trying was not wanting.
 
@@ -3171,7 +3171,7 @@ She still hated school.
 
 She still hated panels.
 
-She still wasn't promising anybody shit.
+She still wasn't promising nobody nothing.
 
 But lying there in the dark, with one braid tightening itself neatly against her scalp, Lorelei had to admit there were worse things in the world than wanting to be good at this.
 

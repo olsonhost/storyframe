@@ -95,13 +95,13 @@ class ExperimentRunner:
             
             # Resolve path safely
             # If path is not absolute, assume it's relative to the project directory projects/{slug}
+            base_path = os.path.join(self.project_dir, 'projects', self.project_slug)
             if not os.path.isabs(path):
-                base_path = os.path.join(self.project_dir, 'projects', self.project_slug)
                 full_path = os.path.abspath(os.path.join(base_path, path))
             else:
                 full_path = path
 
-            if not full_path.startswith(os.path.abspath(self.project_dir)):
+            if not full_path.startswith(os.path.abspath(base_path)):
                 result["errors"].append(f"Reference path escapes project directory: {path}")
                 continue
                 
@@ -292,7 +292,7 @@ class ExperimentRunner:
                 ext = img_data['mime_type'].split('/')[-1]
                 if ext == 'jpeg': ext = 'jpg'
                 
-                rel_dir = os.path.join('experiments', 'results', self.experiment_slug, f"job-{job_id:06d}", f"attempt-001")
+                rel_dir = os.path.join('projects', self.project_slug, 'experiments', 'results', self.experiment_slug, f"job-{job_id:06d}", f"attempt-001")
                 os.makedirs(rel_dir, exist_ok=True)
                 
                 filename = f"image-{i+1:03d}.{ext}"

@@ -58,8 +58,8 @@ class TestExperiments(unittest.TestCase):
         self.db_patcher.stop()
         if os.path.exists("projects/test_project"):
             shutil.rmtree("projects/test_project")
-        if os.path.exists("experiments/results/test_exp"):
-            shutil.rmtree("experiments/results/test_exp")
+        if os.path.exists(f"projects/{self.project_slug}/experiments/results/{self.exp_slug}"):
+            shutil.rmtree(f"projects/{self.project_slug}/experiments/results/{self.exp_slug}")
 
     def test_load_experiment(self):
         runner = ExperimentRunner(self.project_slug, self.exp_slug)

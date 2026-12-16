@@ -1,4 +1,5 @@
 # scripts/update_book_copies.ps1
+CD E:\Projects\Blackrush\storyframe
 
 $LoreleiDir = "projects/lorelei"
 $Directories = @(

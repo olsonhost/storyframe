@@ -37,7 +37,7 @@ Blackrush remained motionless, his knuckles turning white as he gripped the whee
 
 The occupants of the car were still for just a second or two longer as their brains tried to process what they were suddenly seeing behind them.
 
-Lorelei canted her head, still pressed against the glass trying to get a better look, and she shreiked "There's a robot coming out the ground!"
+Lorelei canted her head, still pressed against the glass trying to get a better look, and she shrieked "There's a robot coming out the ground!"
 
 Blackrush adjusted the rearview mirror.
 
@@ -1232,7 +1232,7 @@ Blackrush waited.
 
 Blackrush continued driving.
 
-Lorelei looked back outside. "I helped Nadine. Dude had a knife. He stole her shit. I got it back. She ain't hurt. Nobody died. And everybody act like I did something terrible."
+Lorelei looked back outside. "I helped Nadine. Dude had a knife. He stole her purse. I got it back. She ain't hurt. Nobody died. And everybody act like I did something terrible."
 
 "No one thinks you did something terrible."
 
@@ -1262,7 +1262,7 @@ Blackrush didn't look at her. He focused on the road ahead but spoke. "What make
 
 Lorelei folded her arms.
 
-"You do this shit in class too."
+"You do this stuff in class too."
 
 "Yes. I'm a teacher."
 
@@ -1284,7 +1284,7 @@ Lorelei said, "Then why y'all trying to beat it outta me?"
 
 "We're not trying to beat anything out of you. We're trying to find the best part of you and teach the rest of you to catch up."
 
-Lorelei thought about that. It didn't make sense. She disliked it because it sounded intelligent, but it sounded like teacher bullshit.
+Lorelei thought about that. It didn't make sense. She disliked it because it sounded intelligent, but it sounded like teacher bull crap.
 
 <!-- chunk: chunk_0014 -->
 
@@ -1757,29 +1757,11 @@ He shouted.
 
 She shoved against him. The glass door broke open with a bang. The jewel case fell. The lid opened. Diamonds, watches, gold and gemstones poured out of the enclosure. Nadine lunged through the door, but Kevin grabbed her blouse.
 
-She twisted.
-
-Fabric tore.
-
-Junior grabbed her arm from outside.
+She twisted. Fabric tore. Junior grabbed her arm from outside.
 
 Nadine fell through the opening. Kevin reached after her but then fell back. The door slammed shut. Blue sparks and flashes of light danced around the room. The power umbilical tore loose. Stebner screamed something. Blue light filled the basement with blinding intensity. For one impossible instant Nadine saw Kevin inside the glass box with his mouth open.
 
-Then the machine vanished.
-
-No explosion.
-
-No smoke.
-
-No fragments.
-
-There.
-
-Not there.
-
-The sudden silence was shocking. 
-
-A diamond rolled across the floor, spun in a little circle, then stopped.
+Then the machine vanished. There was no explosion, no smoke, no fragments, just.. there.. and then not there. The sudden silence was shocking. A diamond rolled across the floor, spun in a little circle, then stopped.
 
 Nadine sat on the concrete, Junior still held her arm, while Bella stared at the empty space. Nedry blinked.
 
@@ -1815,9 +1797,7 @@ Nedry stared. "We know," He didn't really know.
 
 Bella's eyes widened.
 
-Stebner continued. "If the machine advanced through time without continuously correcting its spatial coordinates-"
-
-He stopped.
+Stebner continued. "If the machine advanced through time without continuously correcting its spatial coordinates-" He stopped.
 
 Nadine understood only the important part. "He's not going to be here fifty years from now?"
 
@@ -1833,29 +1813,21 @@ Stebner followed her finger and stopped his gaze upon Junior, who held the fraye
 
 Stebner stared at it. "I don't think so. I think that it doesn't have any power. I think that's what they were still working on here. That's why it had so many cables attached to it. There's no logical reason why it would be built that way."
 
-Junior looked at the cable. Then at the empty space. "Womp womp womp."
+Junior looked at the cable, then at the empty space. "Womp womp..."
 
 Far beyond Earth, beyond the planets, beyond anything Kevin had ever known, a glass enclosure appeared in darkness.
 
-Inside, Kevin floated freely. He looked through the transparent wall. Stars. Nothing else.
+Inside, Kevin floated freely. He looked through the transparent wall. Stars. Only stars. A sweep of the Milky Way crossed the impossible sky. Clouds of distant light glowed among blackness deeper than any night.
 
-No building. No street. No Earth. 
+Kevin pressed both hands against the glass. "No." 
 
-A sweep of the Milky Way crossed the impossible sky.
-
-Clouds of distant light glowed among blackness deeper than any night.
-
-Kevin pressed both hands against the glass. "No."
-
-He looked down, and around him, and saw nothing. The jewels were gone. They had spilled out before departure.
-
-"No."
+He looked down, and around him, and saw nothing. The jewels were gone. They had spilled out before departure. "No."
 
 Then he looked outward again.  There was absolutely nothing he could do, he thought to himself. He didn't even have the jewels.
 
-There was nobody to betray. Nobody to threaten. Nobody to bargain with. Nobody to hear him.
+There was nobody to betray, nobody to threaten, nobody to bargain with, and nobody to hear him. There was only one thing he could do. 
 
-There was only one thing he could do. Kevin screamed.
+Kevin screamed.
 
 
 
@@ -2038,7 +2010,7 @@ Blackrush looked at The Captain.
 
 "See?" Blackrush said to Lorelei. "Professional cooperation."
 
-Lorelei folded her arms. "This job is bullshit. I wanna know what happened."
+Lorelei folded her arms. "This job is bull crap. I wanna know what happened."
 
 The Captain smiled. "She's going to be terrific."
 
@@ -2055,8 +2027,6 @@ Lorelei waited for Blackrush to reply. He didn't. She looked up. The two men wer
 Lorelei smiled, and then she grinned until her eyes squinted. "Okay!" she answered.
 
 As they entered the building, and turned towards the office area, Blackrush calmly and quietly repeated the part about not touching anything to Lorelei. Lorelei simply repeated the word "Damn" over and over again as they approached the lifeless robot.
-
-
 
 
 # CHAPTER SIXTEEN
@@ -2216,7 +2186,7 @@ She waited.
 
 "You need to learn how strong not to be."
 
-Lorelei looked down at the card. "That's more corny shit."
+Lorelei looked down at the card. "That's more corny crap."
 
 "Yah."
 

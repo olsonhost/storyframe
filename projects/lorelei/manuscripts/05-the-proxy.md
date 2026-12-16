@@ -654,7 +654,7 @@ Lorelei stopped laughing. "You like being old?"
 
 "I like being sixty-four."
 
-She seemed genuinely disturbed. "Oh damn," she said. "That's fucked up."
+She seemed genuinely disturbed. "Oh damn," she said. "That's messed up."
 
 "Actually, it's pretty great."
 
@@ -724,7 +724,7 @@ Blackrush just looked at her.
 
 Blackrush looked over. 
 
-Lorelei grinned. "I'm fuckin' with you."
+Lorelei grinned. "I'm effin' with you."
 
 Despite himself, he smiled.
 
@@ -2209,7 +2209,7 @@ She stared, and then she smirked. She almost said "Corny", but didn't. There was
 
 Blackrush continued driving. "Liking you can take some work."
 
-"Fuck you."
+"Screw you!"
 
 "There she is."
 

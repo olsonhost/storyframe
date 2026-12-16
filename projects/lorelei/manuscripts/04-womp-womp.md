@@ -529,7 +529,7 @@ Finally Lorelei asked, "School probation too?"
 
 "Yah."
 
-"Waiting for me fuck up again."
+"Waiting for me dick up again."
 
 Blackrush looked at her. "Probably."
 
@@ -1670,7 +1670,7 @@ Roxanne was still unconscious.
 
 Hotel security was still knocking.
 
-Vince stared at the phone. "Seven days!" His expression slowly became ecstatic. "Seven fucking day!"
+Vince stared at the phone. "Seven days!" His expression slowly became ecstatic. "Seven freakin' days!"
 
 Another knock.
 

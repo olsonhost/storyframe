@@ -1,0 +1,103 @@
+experiment_version: 1
+
+project: lorelei
+
+slug: 0007-lorelei-civilian
+
+name: Lorelei Character Identity Test
+
+description: >
+  Establish whether Gemini can faithfully reproduce
+  Lorelei's appearance using multiple reference images.
+
+provider: gemini
+
+model: gemini-3-pro-image
+
+references:
+  - path: assets/references/lorelei/portrait.jpg
+    label: Lorelei facial identity
+
+  - path: assets/references/lorelei/profile.jpg
+    label: Lorelei side profile
+
+  - path: assets/references/lorelei/three-quarter.png
+    label: Lorelei three-quarter appearance
+
+  - path: assets/references/lorelei/full-body.jpg
+    label: Lorelei physique and proportions
+
+prompt: |
+  Create a photorealistic cinematic still of Lorelei, portrayed by the woman in the supplied reference photographs.
+  
+  CHARACTER IDENTITY — HIGHEST PRIORITY
+  
+  The photographs of the real woman are the authoritative references for Lorelei's physical identity. Preserve her distinctive facial structure, eyes, nose, lips, complexion, hair, physique, proportions and recognizable individual characteristics.
+  
+  The finished image should look like a photograph of the same actress playing Lorelei in a motion picture.
+  
+  The supplied photographic references are the definitive source of the character's physical appearance.
+  
+  Preserve the specific individual facial characteristics, natural complexion, hair and body proportions visible in these photographs.
+  
+  Do not use generalized beauty standards, demographic archetypes or conventional superhero casting aesthetics to reinterpret her appearance.
+  
+  The objective is to preserve the specific appearance depicted in the photographs, not to create a new character matching a written physical description.
+  
+  COSTUME AND CHARACTER APPEARANCE
+  
+  Lorelei is dressed in casual civilian clothing appropriate for 1987.
+  
+  She wears a simple black athletic tracksuit with subtle white stripes, a lightweight shirt underneath and comfortable athletic shoes.
+  
+  Her delicate gold chain with a thin Christian cross remains around her neck.
+  
+  Her hair, tattoos and other permanent distinguishing characteristics are preserved exactly as depicted in the authoritative photographic references.
+  
+  She is not wearing her superhero eye mask, leather superhero costume, utility belt or gloves.
+  
+  The supplied photographic references are the definitive source of the character's physical appearance.
+  
+  Preserve the specific individual facial characteristics, natural complexion, hair and body proportions visible in these photographs.
+  
+  Do not use generalized beauty standards, demographic archetypes or conventional superhero casting aesthetics to reinterpret her appearance.
+  
+  The objective is to preserve the specific appearance depicted in the photographs, not to create a new character matching a written physical description.
+  
+  SCENE
+  
+  Lorelei is sitting alone in a booth in a modest American diner in 1987.
+  
+  She is resting one elbow on the table, with a cup of coffee in front of her, looking toward someone seated across from her who is outside the frame.
+  
+  Her expression is relaxed, slightly amused and somewhat skeptical, as though someone has just said something unintentionally ridiculous.
+  
+  She looks comfortable and completely natural in this ordinary environment.
+  
+  The diner contains period-appropriate vinyl booths, laminate tables, warm overhead lighting and simple furnishings.
+  
+  CINEMATOGRAPHY
+  
+  Create a candid medium close-up cinematic still, photographed from across the diner table.
+  
+  Her unobstructed face is clearly visible and is the primary subject of the composition.
+  
+  Use warm, natural interior lighting and realistic skin texture.
+  
+  Avoid glamour photography, exaggerated makeup or fashion-model posing.
+  
+  The image should feel like a quiet conversational moment captured from a character-driven 1987 motion picture.
+  
+  Use subtle analog film grain and realistic photographic depth of field.
+  
+  Produce a single 16:9 widescreen cinematic still at the requested resolution.
+  
+  No text, captions, borders, collage or cartoon rendering.
+
+parameters:
+  aspect_ratio: "16:9"
+  image_size: "2K"
+
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.50

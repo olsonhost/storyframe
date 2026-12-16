@@ -187,8 +187,8 @@ Support human-editable YAML experiment definitions.
 Use the following project-relative directory conventions:
 
 - `assets/references/`
-- `experiments/definitions/`
-- `experiments/results/`
+- `projects/{project}/experiments/definitions/`
+- `projects/{project}/experiments/results/`
 
 Create these directories where necessary.
 
@@ -421,7 +421,7 @@ Store results in uniquely identified directories.
 Suggested structure:
 
 ```text
-experiments/results/
+projects/{project}/experiments/results/
   001-lorelei-portrait/
     job-000001/
       attempt-001/

@@ -2,9 +2,9 @@ experiment_version: 1
 
 project: lorelei
 
-slug: 005-lorelei-identity-closeup-subsequent
+slug: 0008-lorelei-javelin
 
-name: Lorelei Character Identity Test
+name: Lorelei Character with Javelin Vehicle test
 
 description: >
   Establish whether Gemini can faithfully reproduce
@@ -27,6 +27,15 @@ references:
   - path: assets/references/lorelei/full-body.jpg
     label: Lorelei physique and proportions
 
+  - path: assets/references/javelin/side.jpg
+    label: Javelin authoritative vehicle design
+
+  - path: assets/references/javelin/front.jpg
+    label: Javelin authoritative body shape and exterior, front three-quarter view
+
+  - path: assets/references/javelin/rear.jpg
+    label: Javelin authoritative body shape and exterior, rear three-quarter view
+
 prompt: |
   Create a photorealistic cinematic still of Lorelei, portrayed by the woman in the supplied reference photographs.
   
@@ -44,7 +53,7 @@ prompt: |
   
   The objective is to preserve the specific appearance depicted in the photographs, not to create a new character matching a written physical description.
   
-  COSTUME AND CHARACTER APPEARANCE
+    COSTUME AND CHARACTER APPEARANCE
   
   Lorelei is dressed in her established superhero costume, which consists of black leather capri pants, a black leather half-top exposing her bare midriff, black leather fingerless gloves, and a black leather superhero eye mask. The mask leaves her eyes, nose, mouth and lower facial features clearly visible.
   
@@ -62,39 +71,53 @@ prompt: |
   
   Preserve the established character design rather than inventing a new superhero costume.
   
+  SECONDARY VISUAL ASSET — THE JAVELIN
+  
+  The supplied vehicle reference images depict the Javelin, Blackrush's established vehicle.
+  
+  Treat these vehicle photographs as the definitive source of its exterior design, body shape, proportions, color and distinguishing characteristics.
+  
+  Do not substitute a generic sports car or reinterpret the vehicle according to conventional futuristic automobile designs.
+  
+  Preserve the appearance of both Lorelei and the Javelin independently.
+  
+  The references labeled Lorelei establish the character's appearance. The references labeled Javelin establish the vehicle's appearance. Do not transfer visual characteristics between the two subjects.
+  
   SCENE
   
-  Lorelei is standing on a city rooftop at night in 1987, looking directly toward the camera with a confident, mischievous expression that suggests she is contemplating something mildly dangerous.
+  It is a quiet evening in the city in 1987.
   
-  She is wearing her established superhero costume as described above, regardless of the clothing worn in the original reference photographs.
-
-  The city skyline and atmospheric neon lights are visible behind her.
+  The Javelin is parked beside the curb on a largely deserted downtown street.
+  
+  Lorelei, wearing her established superhero costume, is sitting casually on the hood of the Javelin.
+  
+  Her legs hang over the front edge of the hood, and her hands rest naturally beside her.
+  
+  She looks down the street with an expression of mild boredom, as though she has been waiting for something interesting to happen for quite some time.
+  
+  The scene should communicate the personality of a restless young superhero enduring an uneventful evening patrol.
   
   CINEMATOGRAPHY
   
-  Create a cinematic head-and-shoulders close-up of Lorelei, framed from the upper chest to just above her head.
+  Create a cinematic medium-wide shot from a natural three-quarter angle.
   
-  Her face is the primary subject of the composition. Render her facial features with exceptional precision and photographic detail, using the supplied photographs as the authoritative visual references.
+  Both Lorelei and the Javelin are important subjects.
   
-  Preserve the individual facial geometry shown in the photographs rather than interpreting the written physical description as an invitation to invent a new face.
+  Show enough of the vehicle to clearly establish its recognizable design while keeping Lorelei sufficiently prominent to preserve her individual appearance.
   
-  Preserve natural facial asymmetry, distinctive facial proportions, eye shape, nose shape, lips, cheekbones, jawline and natural skin texture.
+  Ensure physically convincing contact between Lorelei and the hood of the vehicle.
   
-  Do not beautify, idealize, reshape or apply glamour retouching to her face.
+  Use realistic proportions, perspective, shadows and reflections.
   
-  Her black leather superhero eye mask and delicate gold cross pendant are visible.
+  The environment is a believable downtown street in 1987, illuminated by streetlights, storefronts and subtle neon lighting.
   
-  She looks directly toward the camera with a subtle, mischievous smile.
+  Avoid excessive futuristic technology or cyberpunk embellishments.
   
-  Use soft cinematic lighting across her face, with atmospheric neon city lights and a slightly out-of-focus 1987 rooftop environment behind her.
-  
-  The lighting must allow her facial characteristics to remain clearly visible. Avoid deep facial shadows or excessive colored lighting across her face.
-  
-  Realistic cinematic photography, subtle analog film grain and the aesthetic of a late-1980s science-fiction action film.
+  Realistic cinematic photography, subtle analog film grain and natural photographic depth of field.
   
   Produce a single 16:9 widescreen cinematic still.
   
-  No text, captions, borders, collage or cartoon rendering.
+  No text, captions, borders or collage.
 
 parameters:
   aspect_ratio: "16:9"

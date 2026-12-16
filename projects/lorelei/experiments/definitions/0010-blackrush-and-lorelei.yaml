@@ -1,0 +1,165 @@
+experiment_version: 1
+
+project: lorelei
+
+slug: 0010-blackrush-and-lorelei
+
+name: Blackrush and Lorelei
+
+description: >
+  Establish whether Gemini can faithfully reproduce
+  Blackrush and Lorelei's appearance using multiple reference images.
+
+provider: gemini
+
+model: gemini-3-pro-image
+
+references:
+  - path: assets/references/lorelei/portrait.jpg
+    label: Character A - Lorelei authoritative facial identity
+
+  - path: assets/references/lorelei/profile.jpg
+    label: Character A - Lorelei side profile
+
+  - path: assets/references/lorelei/three-quarter.png
+    label: Character A - Lorelei facial appearance
+
+  - path: assets/references/lorelei/full-body.jpg
+    label: Character A - Lorelei physical proportions
+
+  - path: assets/references/blackrush/portrait.jpg
+    label: Character B - Blackrush facial identity
+
+  - path: assets/references/blackrush/profile.jpg
+    label: Character B - Blackrush side profile
+
+  - path: assets/references/blackrush/three-quarter.jpg
+    label: Character B - Blackrush facial appearance
+
+  - path: assets/references/blackrush/full-body.jpg
+    label: Character B - Blackrush physical proportions
+
+prompt: |
+  Create a photorealistic cinematic still featuring two distinct superhero characters, Blackrush and Lorelei, portrayed by the two actors in their respective supplied reference photographs. Preserve each character's individual appearance, established costume and personality.
+  
+  CHARACTER IDENTITY
+  
+  This image contains two distinct characters portrayed by two different actors.
+  
+  CHARACTER A — LORELEI
+  
+  The supplied photographic references labeled Character A are the definitive source of Lorelei's physical appearance.
+  
+  Preserve the specific individual facial characteristics, natural complexion, hair and body proportions visible in these photographs.
+  
+  Do not use generalized beauty standards, demographic archetypes or conventional superhero casting aesthetics to reinterpret her appearance.
+  
+  The objective is to preserve the specific appearance depicted in the photographs, not to create a new character matching a written physical description.
+  
+  Her photographic references are authoritative and must take precedence over generalized casting aesthetics or conventional superhero beauty standards.
+  
+  CHARACTER B — BLACKRUSH
+  
+  The reference photographs labeled Character B depict the actor portraying Blackrush.
+  
+  Preserve his recognizable facial characteristics, hair, physique and distinguishing features.
+  
+  Blackrush wears his established superhero patrol costume as described in the accompanying character instructions.
+  
+  Maintain his mature, experienced appearance and physically imposing presence.
+  
+  IDENTITY SEPARATION
+  
+  Lorelei and Blackrush are two independent characters.
+  
+  Do not blend, exchange or transfer facial features, hairstyles, physical characteristics, tattoos, costumes or accessories between them.
+  
+  Preserve the relative height and physical proportions of the two characters according to their established character definitions.
+  
+  Lorelei's photographic likeness is a particularly important requirement of this image.
+  
+  Blackrush is considerably taller, broader and more physically imposing than Lorelei. Lorelei retains her natural slender physique and proportions. Preserve this contrast without exaggerating either character's anatomy.
+  
+  LORELEI COSTUME AND CHARACTER APPEARANCE
+  
+  Lorelei is dressed in her established superhero costume, which consists of black leather capri pants, a black leather half-top exposing her bare midriff, black leather fingerless gloves, and a black leather superhero eye mask. The mask leaves her eyes, nose, mouth and lower facial features clearly visible.
+  
+  Her accessories include a black utility belt equipped with a police radio and various small, understated superhero utility items. She wears lightweight, low-rise black boots and has a criminal probation ankle monitor secured around one ankle.
+  
+  Her only jewelry is a delicate gold chain around her neck with a thin gold Christian cross pendant.
+  
+  The costume is distinctive but practical, reflecting her rebellious streetwise personality. Avoid elaborate armor, oversized accessories, capes, excessive embellishments or futuristic technology inconsistent with 1987.
+  
+  Where supplied, the existing superhero renderings illustrate Lorelei's established costume, accessories, visual personality and character design.
+  
+  Use these renderings as supplementary character design references. If they differ from the actual photographs in facial identity or physical proportions, prioritize the actual photographs. If they differ from the explicit costume description above, prioritize the written costume description.
+  
+  Any cartoon references are provided for character design and costume information only. Do not reproduce their illustration style or exaggerated anatomy.
+  
+  Preserve the established character design rather than inventing a new superhero costume.
+  
+  BLACKRUSH COSTUME AND CHARACTER APPEARANCE
+  
+  Blackrush is a large, muscular, mature Nordic man with blond to light-brown hair, a closely shaved head with light scalp stubble, and a full beard.
+  
+  Preserve his recognizable individual facial characteristics and distinguishing features as depicted in the photographic references labeled Character B.
+  
+  His superhero costume is an original design inspired by historical Nordic and Viking warrior attire, reinterpreted as a modern, practical superhero costume.
+  
+  The costume is entirely black, combining rugged leather, layered fabrics, subtle protective elements and understated warrior-inspired details.
+  
+  It has a strong, imposing silhouette, with exposed muscular upper arms and a black cape. The cape features a natural crossover drape inspired by traditional Nordic cloaks.
+  
+  The costume communicates both the presence of an ancient Viking warrior and the restrained sophistication of an experienced modern superhero.
+  
+  It should appear authentic, functional and physically believable, rather than ornamental or theatrical.
+  
+  Avoid elaborate fantasy armor, metallic ornamentation, oversized shoulder pieces, decorative helmets, glowing technology or recognizable costumes belonging to other superhero characters.
+  
+  Blackrush carries no visible weapons in this scene.
+  
+  SCENE
+  
+  Blackrush and Lorelei are standing together on a downtown city rooftop during an evening patrol in 1987.
+  
+  Blackrush stands on the left side of the composition with his arms folded, looking out across the city with a weary, unimpressed expression.
+  
+  Lorelei stands on the right side of the composition, looking toward Blackrush with a mischievous grin.
+  
+  Her posture and expression suggest that she has just made a sarcastic observation.
+  
+  Blackrush looks like an experienced veteran who is attempting to maintain his patience with an unusually troublesome young superhero.
+  
+  Lorelei looks completely entertained by his lack of enthusiasm.
+  
+  The relationship between the two characters should be immediately apparent through their expressions and body language without requiring dialogue.
+  
+  CINEMATOGRAPHY
+  
+  Create a cinematic medium-wide two-character composition, with both characters visible from approximately the knees upward.
+  
+  Position them sufficiently close together to communicate that they are interacting, while maintaining clear visual separation between their faces and costumes.
+  
+  Both faces should be clearly visible.
+  
+  Keep both characters' faces visible in three-quarter view rather than complete side profile. Frame them closely enough that their individual facial characteristics remain recognizable.
+  
+  Use realistic perspective and preserve their relative physical proportions.
+  
+  The softly illuminated city skyline is visible behind them.
+  
+  Use natural cinematic lighting, subtle analog film grain and the visual aesthetic of a late-1980s science-fiction adventure film.
+  
+  The image should feel like a candid conversational moment from an actual movie, not a promotional photograph of two superheroes posing together.
+  
+  Produce a single 16:9 widescreen cinematic still.
+  
+  No text, captions, speech bubbles, borders or collage.
+
+parameters:
+  aspect_ratio: "16:9"
+  image_size: "2K"
+
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.50

@@ -68,7 +68,7 @@ budget:
 ## 6. Output Structure
 
 Generated images and metadata are stored in:
-`experiments/results/{experiment_slug}/job-{job_id}/attempt-{attempt_number}/`
+`projects/{project_slug}/experiments/results/{experiment_slug}/job-{job_id}/attempt-{attempt_number}/`
 
 Files:
 - `image-001.png` (or .jpg)

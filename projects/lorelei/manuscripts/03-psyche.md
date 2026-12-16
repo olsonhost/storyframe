@@ -882,7 +882,7 @@ Blaine silently mouthed along with her. Lorelei saw him. "-maybe I'ma go out a v
 
 Tripp buried his face in his palm.
 
-"Maybe I have one bad day and I'ma go out a villain. What about that shit?"
+"Maybe I have one bad day and I'ma go out a villain. What about that sh-- stuff?"
 
 There was laughter now. Blackrush studied her. He understood the question perfectly. 
 
@@ -1146,9 +1146,9 @@ Celeste waited until Lorelei was halfway through changing into her superhero clo
 
 Lorelei continued fastening the leather upper portion of her suit.
 
-Tripp stood near the open doorway to the training corridor. He also mocked, "What about that shit?"
+Tripp stood near the open doorway to the training corridor. He also mocked, "What about that sh-sh-sh-stuff?"
 
-Parker echoed him immediately. "What about that shit?"
+Parker echoed him immediately. "What about that sh-sh-stuff?"
 
 Lorelei closed her locker.
 
@@ -1390,7 +1390,7 @@ Lorelei stared ahead. "So what, machine says I'm crazy, I'm out?"
 
 "They're using more administrative words," Blackrush answered.
 
-"Same shit."
+"Same bull."
 
 "Essentially."
 
@@ -1581,7 +1581,7 @@ Buckshot deleted the rear side window of the Javelin and peppered the ceiling wi
 
 Blackrush noticed this in the mirror. He allowed himself one chuckle.  That window had been stuck shut for years.
 
-"Okay, fuck him." Lorelei shouted. She reached for the door latch.
+"Okay, screw him!" Lorelei shouted. She reached for the door latch.
 
 "Stay in the car."
 
@@ -2277,7 +2277,7 @@ Animal swept a chair aside. CRASH. Nadine jumped. Animal pointed at Nedry. "You 
 
 "A little." Nedry joked, his eyes no longer focusing in sync.
 
-Animal looked at Bella. She laughed. Actually laughed at him. Then, humiliation became something else. Animal waved the report with such intense hostility that the paper made whooshing sounds in the air. "Fuck all of you." He shouted. He stormed out. The door slammed.
+Animal looked at Bella. She laughed. Actually laughed at him. Then, humiliation became something else. Animal waved the report with such intense hostility that the paper made whooshing sounds in the air. "Screw all of you!" He shouted. He stormed out. The door slammed.
 
 Nadine stared after him. The big scary bodyguard named Animal had exploded with violent fury, but Nadine saw intense pain in his face.
 
@@ -2680,7 +2680,7 @@ She hurried after him. "You better not use my dad again."
 
 "I was thinking of using you."
 
-Lorelei stopped again. "Man, fuck this school."
+Lorelei stopped again. "Man, screw this school."
 
 Blackrush smiled, just a little.
 
