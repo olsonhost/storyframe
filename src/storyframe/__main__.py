@@ -2,6 +2,8 @@ import argparse
 import sys
 import json
 import os
+import fnmatch
+import time
 from .importer import import_project
 from .database import get_connection
 from .experiments.runner import ExperimentRunner
@@ -30,9 +32,15 @@ def main():
     exp_val_parser.add_argument('slug', help='Experiment slug')
 
     # Experiment run
-    exp_run_parser = exp_subparsers.add_parser('run', help='Run experiment')
+    exp_run_parser = exp_subparsers.add_parser(
+        'run', 
+        help='Run experiments sequentially',
+        description='Execute one or more experiments sequentially. Supports wildcard patterns (*, ?, []) in the slug. '
+                    'Patterns match experiment slugs (excluding .yaml extension). '
+                    'Quote patterns to avoid shell expansion.'
+    )
     exp_run_parser.add_argument('project', help='Project slug')
-    exp_run_parser.add_argument('slug', help='Experiment slug')
+    exp_run_parser.add_argument('slug', help='Experiment slug or wildcard pattern')
     exp_run_parser.add_argument('--dry-run', action='store_true', help='Validate and estimate only')
     exp_run_parser.add_argument('--execute', action='store_true', help='Perform live generation request')
 
@@ -143,6 +151,111 @@ def handle_status(args):
     finally:
         conn.close()
 
+def discover_experiment_slugs(project_slug):
+    definitions_dir = os.path.join('projects', project_slug, 'experiments', 'definitions')
+    if not os.path.exists(definitions_dir):
+        return []
+    
+    slugs = []
+    try:
+        for filename in os.listdir(definitions_dir):
+            if filename.endswith('.yaml'):
+                slugs.append(filename[:-5])
+    except Exception:
+        return []
+    return sorted(slugs)
+
+def handle_experiment_batch_run(args, matched_slugs):
+    start_time = time.time()
+    num_matched = len(matched_slugs)
+    
+    print("StoryFrame Experiment Batch")
+    print("===========================")
+    print()
+    print(f"Project: {args.project}")
+    print(f"Pattern: {args.slug}")
+    print(f"Mode: {'EXECUTE' if args.execute else 'DRY-RUN'}")
+    print()
+    print(f"Matched experiments: {num_matched}")
+    print()
+    for slug in matched_slugs:
+        print(f"  {slug}")
+    print()
+    
+    total_budget = 0.0
+    for slug in matched_slugs:
+        runner = ExperimentRunner(args.project, slug)
+        errors = runner.load()
+        if not errors:
+            budget = runner.definition.get('budget', {})
+            total_budget += float(budget.get('max_estimated_cost_usd', 0))
+
+    print(f"Combined configured budget: ${total_budget:.2f}")
+    print()
+    
+    successful = []
+    failed = []
+    
+    try:
+        for i, slug in enumerate(matched_slugs, 1):
+            print(f"[{i}/{num_matched}] Running {slug}")
+            runner = ExperimentRunner(args.project, slug)
+            errors = runner.load()
+            if errors:
+                print(f"Errors loading experiment '{slug}':")
+                for err in errors:
+                    print(f"  - {err}")
+                failed.append(slug)
+                print()
+                continue
+            
+            if args.execute:
+                result = runner.run(execute=True)
+                if result['success']:
+                    print(f"\nSuccess! Job ID: {result['job_id']}")
+                    print("Generated images:")
+                    for img in result['images']:
+                        print(f"  - {img}")
+                    successful.append(slug)
+                else:
+                    print("\nExecution failed:")
+                    for err in result.get('errors', []):
+                        print(f"  - {err}")
+                    if result.get('error'):
+                        print(f"  - {result['error']}")
+                    failed.append(slug)
+            else:
+                result = runner.dry_run()
+                print_validation_result(result)
+                if result['success']:
+                    successful.append(slug)
+                else:
+                    failed.append(slug)
+            print()
+    except KeyboardInterrupt:
+        print("\nBatch interrupted by user.")
+    
+    elapsed_time = time.time() - start_time
+    minutes = int(elapsed_time // 60)
+    seconds = int(elapsed_time % 60)
+    
+    print("BATCH COMPLETE")
+    print("==============")
+    print()
+    print(f"Matched:      {num_matched}")
+    print(f"Successful:   {len(successful)}")
+    print(f"Failed:        {len(failed)}")
+    print(f"Elapsed time: {minutes}m {seconds}s")
+    
+    if failed:
+        print()
+        print("Failed experiments:")
+        for slug in failed:
+            print(f"  {slug}")
+            
+    if failed:
+        sys.exit(1)
+
 def handle_experiment(args):
     if args.subcommand == 'validate':
         runner = ExperimentRunner(args.project, args.slug)
@@ -159,6 +272,16 @@ def handle_experiment(args):
             sys.exit(1)
 
     elif args.subcommand == 'run':
+        is_wildcard = any(c in args.slug for c in '*?[]')
+        if is_wildcard:
+            all_slugs = discover_experiment_slugs(args.project)
+            matched_slugs = [s for s in all_slugs if fnmatch.fnmatchcase(s, args.slug)]
+            if not matched_slugs:
+                print(f"No experiments matched pattern '{args.slug}' in project '{args.project}'.")
+                sys.exit(1)
+            handle_experiment_batch_run(args, matched_slugs)
+            return
+
         runner = ExperimentRunner(args.project, args.slug)
         errors = runner.load()
         if errors:

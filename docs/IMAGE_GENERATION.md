@@ -59,8 +59,9 @@ budget:
 ## 5. CLI Commands
 
 - **Validate:** `python -m storyframe experiment validate <project> <slug>`
-- **Run (Dry-run):** `python -m storyframe experiment run <project> <slug> --dry-run`
-- **Run (Execute):** `python -m storyframe experiment run <project> <slug> --execute`
+- **Run:** `python -m storyframe experiment run <project> <slug_or_wildcard> [--execute]`
+  - Supports wildcard patterns (e.g., `"0000-*"`). Patterns should be quoted to prevent shell expansion.
+  - Executes multiple matching experiments sequentially.
 - **List:** `python -m storyframe experiment list <project>`
 - **Show:** `python -m storyframe experiment show <job_id>`
 - **Usage:** `python -m storyframe usage <project>`
