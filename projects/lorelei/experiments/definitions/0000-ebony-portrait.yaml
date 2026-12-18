@@ -18,50 +18,9 @@ references:
   label: Ebony 123 1 (8) image
 - path: assets/references/ebony/123_1 (9).jpeg
   label: Ebony 123 1 (9) image
-- path: assets/references/ebony/125183868_202674561372024_6326660930747660157_n.jpg
-  label: Ebony 125183868 202674561372024 6326660930747660157 n image
 - path: assets/references/ebony/89874381_110835660555915_1763346991431024640_n.jpg
   label: Ebony 89874381 110835660555915 1763346991431024640 n image
-- path: assets/references/ebony/eclipse-cover.jpg
-  label: Ebony eclipse-cover image
-- path: assets/references/ebony/eclipse.jpg
-  label: Ebony eclipse image
-- path: assets/references/ebony/grok-image-d763ad5a-18e8-4f76-94d5-e90edcfacc63.jpg
-  label: Ebony grok-image-d763ad5a-18e8-4f76-94d5-e90edcfacc63 image
-- path: assets/references/ebony/IMG_20261207_133932.jpg
-  label: Ebony IMG 20261207 133932 image
-- path: assets/references/ebony/IMG_20261207_133937.jpg
-  label: Ebony IMG 20261207 133937 image
-- path: assets/references/ebony/IMG_20261216_114222.jpg
-  label: Ebony IMG 20261216 114222 image
-- path: assets/references/ebony/IMG_20261216_114224.jpg
-  label: Ebony IMG 20261216 114224 image
-- path: assets/references/ebony/IMG_20261216_114225.jpg
-  label: Ebony IMG 20261216 114225 image
-- path: assets/references/ebony/nicole1.png
-  label: Ebony nicole1 image
-- path: assets/references/ebony/nicole11.png
-  label: Ebony nicole11 image
-- path: assets/references/ebony/nicole12.png
-  label: Ebony nicole12 image
-- path: assets/references/ebony/nicole13.png
-  label: Ebony nicole13 image
-- path: assets/references/ebony/nicole2.png
-  label: Ebony nicole2 image
-- path: assets/references/ebony/nicole6.png
-  label: Ebony nicole6 image
-- path: assets/references/ebony/nicole7.png
-  label: Ebony nicole7 image
-- path: assets/references/ebony/nicole8.png
-  label: Ebony nicole8 image
-- path: assets/references/ebony/nicole9.png
-  label: Ebony nicole9 image
-- path: assets/references/ebony/Screenshot_20260904_123534_Chrome.jpg
-  label: Ebony Screenshot 20260904 123534 Chrome image
-- path: assets/references/ebony/Screenshot_20260904_123553_Chrome.jpg
-  label: Ebony Screenshot 20260904 123553 Chrome image
-- path: assets/references/ebony/that-dress.jpeg
-  label: Ebony that-dress image
+
 prompt: "Create a photorealistic cinematic still of Ebony, the character depicted\
   \ in the supplied reference images.\n\nCHARACTER IDENTITY \u2014 HIGHEST PRIORITY\n\
   \nThe photographic reference images are the authoritative references for Ebony's\
