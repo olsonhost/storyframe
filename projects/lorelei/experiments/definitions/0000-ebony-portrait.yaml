@@ -18,8 +18,6 @@ references:
   label: Ebony 123 1 (8) image
 - path: assets/references/ebony/123_1 (9).jpeg
   label: Ebony 123 1 (9) image
-- path: assets/references/ebony/89874381_110835660555915_1763346991431024640_n.jpg
-  label: Ebony 89874381 110835660555915 1763346991431024640 n image
 
 prompt: "Create a photorealistic cinematic still of Ebony, the character depicted\
   \ in the supplied reference images.\n\nCHARACTER IDENTITY \u2014 HIGHEST PRIORITY\n\
