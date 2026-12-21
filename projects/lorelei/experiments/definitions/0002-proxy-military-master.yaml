@@ -1,0 +1,74 @@
+experiment_version: 1
+project: lorelei
+slug: 0002-proxy-military-master
+name: Character Identity Test - Proxy USR-1
+description: 'Create a photorealistic, full-body cinematic reference photograph of the USR-1, also known as the Proxy'
+provider: gemini
+model: gemini-3-pro-image
+references:
+- path: assets/references/proxy/front.png
+  label: Proxy full-body frontal image
+- path: assets/references/proxy/rear.png
+  label: Proxy full-body rear image
+- path: assets/references/proxy/profile.png
+  label: Proxy full-body profile image
+- path: assets/references/proxy/three-quarter.png
+  label: Proxy full-body three-quarter image
+
+
+prompt: |
+  Create a photorealistic, full-body cinematic reference photograph of the USR-1, also known as the Proxy, an original experimental military robot designed and constructed during the late 1970s and early 1980s.
+  
+  MECHANICAL DESIGN
+  
+  The machine stands approximately eight feet tall. It has an imposing humanoid silhouette with distinctly ape-like proportions, enormous shoulders, a massive upper torso, disproportionately long arms, oversized forearms, powerful legs, and a comparatively small head.
+  
+  Its construction consists of heavy overlapping dark gunmetal steel armor plates attached to a complex internal electromechanical and hydraulic framework. The mechanical construction is functional, utilitarian, experimental, and intimidating.
+  
+  The shoulders are protected by large curved steel armor housings. The chest features a massive reinforced breastplate. Portions of the abdomen, shoulders, elbows, hips, knees, and neck reveal internal hydraulic pistons, bundled electrical cables, mechanical linkages, and industrial machinery.
+  
+  Each hand has three elongated, sharply pointed articulated steel claws and one opposing mechanical thumb. The claws have visible mechanical joints and appear capable of extraordinary gripping strength.
+  
+  The legs are heavy and powerful, with clearly defined mechanical knees and broad industrial feet incorporating three articulated metal toe sections.
+  
+  MILITARY HEAD
+  
+  The head is small relative to the enormous body and consists of a compact, angular, armored military sensor housing mounted on a short reinforced mechanical neck.
+  
+  It has no human facial features, mouth, nose, or expressive eyebrows.
+  
+  A single prominent circular optical sensor serves as its central eye. Smaller passive sensor apertures may surround the primary optic without resembling additional eyes.
+  
+  There is no television, monitor, or display screen attached to the robot.
+  
+  MATERIALS AND CONDITION
+  
+  The machine is constructed from dark gunmetal steel, weathered industrial alloys, black hydraulic hoses, copper wiring, and exposed mechanical components.
+  
+  Its armor has scratches, abrasions, machining marks, worn edges, and subtle oily residue.
+  
+  It should appear to be a dangerous functioning prototype, not a polished futuristic consumer product, a human wearing armor, or an alien creature.
+
+  Its engineering aesthetic belongs to the late 1970s and early 1980s: heavy, analog, industrial, mechanical, and overbuilt.
+  
+  REFERENCE COMPOSITION
+  
+  Show the complete robot from the top of its head to the bottoms of its feet in a neutral, stationary, slightly three-quarter standing pose.
+  
+  Both hands, all claws, both feet, and the complete body must be clearly visible and unobstructed.
+  
+  Position the machine in a plain industrial photographic testing bay with a concrete floor, neutral background, and soft, even lighting that reveals the construction of the machinery.
+  
+  The robot is dormant and stationary. Its appearance alone should suggest enormous stored mechanical power and potential danger.
+  
+  No environmental distractions, steam clouds, excessive sparks, active combat, humans, weapons, text, diagrams, borders, or labels.
+  
+  Photorealistic practical-effects science fiction, authentic industrial materials, realistic mechanical construction, and subtle analog film texture.
+  
+  Produce one exceptionally detailed, full-body reference image of a single original machine.
+parameters:
+  aspect_ratio: '16:9'
+  image_size: 2K
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.5

@@ -1,0 +1,44 @@
+experiment_version: 1
+project: lorelei
+slug: 0004-stebner-proxy-lab
+name: Scene Test - Proxy in Laboratory
+description: 'Test character identity preservation in an environment'
+provider: gemini
+model: gemini-3-pro-image
+
+references:
+  - path: assets/references/proxy/front.png
+    label: Authoritative Proxy frontal appearance
+  - path: assets/references/proxy/three-quarter.png
+    label: Authoritative Proxy proportions and mechanical construction
+  - path: assets/references/stebner/happy.jpg
+    label: Authoritative Proxy facial expression appearance
+  - path: assets/references/stebner/three-quarter.jpg
+    label: Authoritative Proxy proportions and mechanical construction
+
+prompt: |
+  Create a photorealistic cinematic still from a science fiction film set in 1987.
+  
+  CHARACTER IDENTITY
+  
+  This image contains two distinct characters portrayed by one human (stebner) and one robot (proxy) actor.
+  
+  Dr. Stebner stands beside the USR-1 prototype military robot ("Proxy") in his underground robotics laboratory. Preserve the exact identities and visual designs of both subjects from the supplied reference images, and maintain the established laboratory environment.
+  
+  Stebner is examining diagnostic readings on a nearby CRT computer terminal. The enormous eight-foot-tall robot stands beside him, motionless, its single blue optical sensor directed toward Stebner.
+  
+  Show both characters in the same physical space, with convincing relative scale, perspective, contact shadows and consistent environmental lighting. Stebner appears comfortable and professionally engrossed in his work despite the intimidating presence of the machine.
+  
+  The atmosphere suggests a scientist working late at night on an extraordinary secret project.
+  
+  Medium-wide cinematic two-shot, realistic industrial materials, authentic 1980s technology, practical-effects science fiction cinematography and subtle film grain.
+  
+  Do not redesign either character.
+
+parameters:
+  aspect_ratio: '16:9'
+  image_size: 2K
+
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.5

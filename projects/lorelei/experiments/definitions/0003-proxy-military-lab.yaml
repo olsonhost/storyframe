@@ -1,0 +1,51 @@
+experiment_version: 1
+project: lorelei
+slug: 0003-proxy-military-lab
+name: Scene Test - Proxy in Laboratory
+description: 'Test character identity preservation in an environment'
+provider: gemini
+model: gemini-3-pro-image
+
+references:
+  - path: assets/references/proxy/front.png
+    label: Authoritative Proxy frontal appearance
+  - path: assets/references/proxy/three-quarter.png
+    label: Authoritative Proxy proportions and mechanical construction
+
+prompt: |
+  Create a photorealistic cinematic still of the exact
+  robot depicted in the reference images, standing in
+  a secret underground robotics research laboratory
+  in 1987.
+
+  Preserve its established silhouette, mechanical design,
+  proportions, weathered steel construction, articulated
+  claws and single blue optical sensor.
+
+  The robot is approximately eight feet tall.
+
+  The laboratory contains period-appropriate CRT computer
+  terminals, oscilloscopes, electronic test equipment,
+  industrial machinery, electrical cables, workbenches
+  and overhead fluorescent lighting.
+
+  The robot stands motionless, its optical sensor
+  illuminated, awaiting further instructions.
+
+  Wide environmental shot showing the complete robot
+  and its surroundings.
+
+  Authentic 1980s science fiction cinematography,
+  photorealistic practical effects, atmospheric lighting
+  and subtle analog film texture.
+
+  No humans, no modern technology, no holographic displays.
+  Do not redesign the robot.
+
+parameters:
+  aspect_ratio: '16:9'
+  image_size: 2K
+
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.5
