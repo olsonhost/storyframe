@@ -1,0 +1,122 @@
+asset_pack_version: 1
+project: lorelei
+slug: proxy-tv
+name: Proxy Television Configuration
+description: >
+  Generate a complete reference image set for the
+  approved television configuration of the Proxy.
+
+provider: gemini
+model: gemini-3-pro-image
+
+output_directory: assets/references/proxy_tv
+
+shared_references:
+- path: assets/references/proxy_tv/portrait.jpg
+  label: >
+    Authoritative television head, mounting brackets,
+    mechanical neck and cable configuration.
+  role: identity
+
+shared_prompt: |
+  Create a photorealistic reference photograph of the
+  television configuration of the Proxy.
+
+  Preserve the exact mechanical body construction,
+  proportions, silhouette, armor, articulated claws,
+  exposed machinery and weathered industrial materials
+  of the original military robot reference.
+
+  Replace only the original military sensor head with
+  the approved television head shown in the supplied
+  portrait reference.
+
+  Preserve the vintage brown woodgrain television cabinet,
+  curved CRT glass, silver screen surround, right-side
+  tuning controls, speaker grille, crude steel mounting
+  brackets, oversized mounting bolts and exposed electrical
+  and coaxial cables.
+
+  Preserve the original mechanical neck.
+
+  The television screen is switched off.
+
+  The robot is approximately eight feet tall in its
+  original military configuration. Preserve the original
+  body scale and proportions with the replacement head.
+
+  The result must depict the same physical machine with
+  a modified head, not a newly designed robot.
+
+  Authentic 1980s practical-effects science fiction,
+  realistic industrial materials and photographic lighting.
+
+parameters:
+  aspect_ratio: '9:16'
+  image_size: 2K
+
+shots:
+- id: front
+  filename: front.png
+  references:
+  - path: assets/references/proxy/front.png
+    label: Authoritative frontal mechanical construction
+    role: composition
+  prompt: |
+    Direct frontal full-body reference photograph.
+    Neutral standing pose, complete body visible.
+    Plain neutral background and even lighting.
+
+- id: rear
+  filename: rear.png
+  references:
+  - path: assets/references/proxy/rear.png
+    label: Authoritative rear mechanical construction
+    role: composition
+  prompt: |
+    Direct rear full-body reference photograph.
+    Preserve the rear chassis of the original robot.
+    Show the rear television cabinet, supporting
+    brackets and visible cable routing.
+    Plain neutral background and even lighting.
+
+- id: profile
+  filename: profile.png
+  references:
+  - path: assets/references/proxy/profile.png
+    label: Authoritative side mechanical construction
+    role: composition
+  prompt: |
+    Direct side-profile full-body reference photograph.
+    Match the viewing direction of the body reference.
+    Show the depth of the vintage CRT cabinet and the
+    connection between the television and mechanical neck.
+    Plain neutral background and even lighting.
+
+- id: three-quarter
+  filename: three-quarter.png
+  references:
+  - path: assets/references/proxy/three-quarter.png
+    label: Authoritative three-quarter body construction
+    role: composition
+  prompt: |
+    Full-body three-quarter reference photograph.
+    Match the pose and perspective of the military
+    body reference.
+    Plain neutral background and even lighting.
+
+- id: master
+  filename: master.jpg
+  references:
+  - path: assets/references/proxy/master.jpg
+    label: Original authoritative military master image
+    role: composition
+  prompt: |
+    Cinematic full-body master reference photograph.
+    Match the original military master image's pose,
+    perspective, industrial setting and lighting.
+    Show the complete television-equipped robot.
+
+budget:
+  max_requests: 5
+  max_estimated_cost_usd: 2.5

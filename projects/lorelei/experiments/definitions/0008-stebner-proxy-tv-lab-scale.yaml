@@ -1,0 +1,110 @@
+experiment_version: 1
+project: lorelei
+slug: 0008-stebner-proxy-tv-lab-scale
+name: Scene Test - Television Proxy Proportional Consistency
+description: 'Test preservation of canonical component proportions and character scale'
+provider: gemini
+model: gemini-3-pro-image
+
+references:
+  - path: assets/references/proxy_tv/front.jpg
+    label: Authoritative robot anatomy and component proportions
+
+  - path: assets/references/proxy_tv/three-quarter.jpg
+    label: Authoritative robot construction and television dimensions
+
+  - path: assets/references/stebner/happy.jpg
+    label: Authoritative facial identity of Dr. Stebner
+
+  - path: assets/references/stebner/three-quarter.jpg
+    label: Authoritative physical appearance of Dr. Stebner
+
+prompt: |
+  Create a photorealistic cinematic still from a science
+  fiction film set in 1987.
+
+  This image contains two distinct characters portrayed
+  by one human actor (Stebner) and one robot actor (Proxy).
+
+  CHARACTER PROPORTIONS
+
+  The Proxy is an approximately eight-foot-tall
+  industrial humanoid robot.
+
+  Its head is a small vintage portable woodgrain CRT
+  television, not a large living-room television.
+
+  Preserve the exact relative proportions of the
+  television and mechanical body as demonstrated
+  in the supplied full-body reference photographs.
+
+  The complete television cabinet is approximately
+  45 percent of the robot's total shoulder width.
+
+  The television cabinet height is approximately
+  13 percent of the robot's total standing height.
+
+  The television must be considerably narrower than
+  the armored breastplate.
+
+  The original exposed mechanical neck remains clearly
+  visible between the television mounting bracket and
+  the robot's shoulders.
+
+  Do not enlarge the television for dramatic or
+  expressive effect.
+
+  Preserve the compact television cabinet, tuning
+  controls, mounting brackets and exposed cables.
+
+  The television screen is switched off.
+
+  SCENE
+
+  Dr. Stebner stands at his electronics workbench
+  in his underground robotics laboratory at
+  Gamora Pharmaceuticals.
+
+  He wears his familiar dirty laboratory coat and
+  is examining diagnostic equipment.
+
+  The Proxy stands upright beside him, its arms
+  relaxed at its sides.
+
+  Both characters stand on the same floor at
+  approximately the same distance from the camera.
+
+  The robot towers over Stebner.
+
+  The laboratory is cramped and cluttered with
+  period-appropriate CRT computer terminals,
+  oscilloscopes, cables, industrial machinery
+  and overhead fluorescent lighting.
+
+  CAMERA
+
+  Wide environmental cinematic two-shot.
+
+  Show both characters completely, from head to feet,
+  with sufficient space above their heads.
+
+  Natural perspective using a conventional
+  50mm-equivalent camera lens.
+
+  Avoid exaggerated perspective, extreme low angles,
+  forced perspective and foreground enlargement.
+
+  Preserve the canonical physical proportions of
+  both characters.
+
+  Authentic 1980s practical-effects science fiction,
+  photorealistic materials, atmospheric lighting
+  and subtle analog film texture.
+
+parameters:
+  aspect_ratio: '16:9'
+  image_size: 2K
+
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.5

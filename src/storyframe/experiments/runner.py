@@ -24,6 +24,10 @@ class ExperimentRunner:
 
     def load(self) -> List[str]:
         errors = []
+        if not self.experiment_path:
+             errors.append("No experiment path or definition provided.")
+             return errors
+
         if not os.path.exists(self.experiment_path):
             errors.append(f"Experiment definition not found: {self.experiment_path}")
             return errors
@@ -35,6 +39,10 @@ class ExperimentRunner:
             errors.append(f"Failed to parse YAML: {e}")
             return errors
 
+        return self.validate_definition()
+
+    def validate_definition(self) -> List[str]:
+        errors = []
         # Basic schema validation
         required_fields = ['experiment_version', 'project', 'slug', 'provider', 'model', 'prompt']
         for field in required_fields:

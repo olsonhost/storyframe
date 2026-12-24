@@ -7,6 +7,7 @@ import time
 from .importer import import_project
 from .database import get_connection
 from .experiments.runner import ExperimentRunner
+from .assets.runner import AssetPackRunner
 
 def main():
     parser = argparse.ArgumentParser(prog='python -m storyframe')
@@ -56,6 +57,38 @@ def main():
     usage_parser = subparsers.add_parser('usage', help='Project usage report')
     usage_parser.add_argument('project', help='Project slug')
 
+    # Asset Pack command
+    ap_parser = subparsers.add_parser('asset-pack', help='Asset pack generator')
+    ap_subparsers = ap_parser.add_subparsers(dest='subcommand', help='Asset pack subcommands')
+
+    # Asset Pack list
+    ap_list_parser = ap_subparsers.add_parser('list', help='List asset packs')
+    ap_list_parser.add_argument('project', help='Project slug')
+
+    # Asset Pack validate
+    ap_val_parser = ap_subparsers.add_parser('validate', help='Validate asset pack definition')
+    ap_val_parser.add_argument('project', help='Project slug')
+    ap_val_parser.add_argument('slug', help='Asset pack slug')
+
+    # Asset Pack plan
+    ap_plan_parser = ap_subparsers.add_parser('plan', help='Preview execution plan')
+    ap_plan_parser.add_argument('project', help='Project slug')
+    ap_plan_parser.add_argument('slug', help='Asset pack slug')
+    ap_plan_parser.add_argument('--shot', help='Select individual shot')
+
+    # Asset Pack run
+    ap_run_parser = ap_subparsers.add_parser('run', help='Run asset pack generation')
+    ap_run_parser.add_argument('project', help='Project slug')
+    ap_run_parser.add_argument('slug', help='Asset pack slug')
+    ap_run_parser.add_argument('--shot', help='Run individual shot')
+    ap_run_parser.add_argument('--resume', action='store_true', help='Resume incomplete execution')
+    ap_run_parser.add_argument('--execute', action='store_true', help='Perform live generation requests')
+
+    # Asset Pack status
+    ap_status_parser = ap_subparsers.add_parser('status', help='Display pack status')
+    ap_status_parser.add_argument('project', help='Project slug')
+    ap_status_parser.add_argument('slug', help='Asset pack slug')
+
     args = parser.parse_args()
 
     if args.command == 'import':
@@ -66,6 +99,8 @@ def main():
         handle_experiment(args)
     elif args.command == 'usage':
         handle_usage(args)
+    elif args.command == 'asset-pack':
+        handle_asset_pack(args)
     else:
         parser.print_help()
 
@@ -255,6 +290,150 @@ def handle_experiment_batch_run(args, matched_slugs):
             
     if failed:
         sys.exit(1)
+
+def handle_asset_pack(args):
+    if args.subcommand == 'list':
+        slugs = AssetPackRunner.discover_pack_slugs(args.project)
+        print(f"Asset Packs for project '{args.project}':")
+        if not slugs:
+            print("  (None found)")
+        for slug in slugs:
+            print(f"  - {slug}")
+        return
+
+    runner = AssetPackRunner(args.project, args.slug)
+    errors = runner.load()
+    if errors:
+        print(f"Errors loading asset pack '{args.slug}':")
+        for err in errors:
+            print(f"  - {err}")
+        sys.exit(1)
+
+    if args.subcommand == 'validate':
+        result = runner.validate()
+        print_ap_validation_result(result)
+        if not result['success']:
+            sys.exit(1)
+
+    elif args.subcommand == 'plan':
+        result = runner.plan(shot_id=args.shot)
+        if not result['success']:
+            print("Plan generation failed:")
+            for err in result.get('errors', []):
+                print(f"  - {err}")
+            sys.exit(1)
+        print_ap_plan(result['plan'])
+
+    elif args.subcommand == 'run':
+        if args.execute:
+            print(f"Running asset pack '{args.slug}'...")
+            result = runner.run(execute=True, shot_id=args.shot, resume=args.resume)
+            if result['success']:
+                print("\nExecution complete.")
+                print(f"Execution ID: {result['execution_id']}")
+                for r in result['results']:
+                    shot_res = r['result']
+                    print(f"  Shot '{r['shot_id']}': {'SUCCESS' if shot_res['success'] else 'FAILED'}")
+                    if shot_res['success']:
+                        print(f"    Job ID: {shot_res['job_id']}")
+                        for img in shot_res['images']:
+                            print(f"    - {img}")
+            else:
+                print("\nExecution failed or incomplete.")
+                print(f"Execution ID: {result['execution_id']}")
+                for r in result['results']:
+                    print(f"  Shot '{r['shot_id']}': {'SUCCESS' if r['result']['success'] else 'FAILED'}")
+                sys.exit(1)
+        else:
+            result = runner.run(execute=False, shot_id=args.shot, resume=args.resume)
+            print("\nDRY-RUN: Resolved execution plan")
+            for r in result['results']:
+                print(f"  Shot '{r['shot_id']}': {'READY' if r['result']['success'] else 'VALIDATION FAILED'}")
+                if not r['result']['success']:
+                    for err in r['result'].get('errors', []):
+                         print(f"    - {err}")
+            print("\nUse --execute to perform live generation.")
+
+    elif args.subcommand == 'status':
+        status = runner.get_status()
+        print_ap_status(status)
+    else:
+        print("Invalid asset-pack subcommand.")
+
+def print_ap_validation_result(result):
+    print(f"\nAsset Pack Validation: {'SUCCESS' if result['success'] else 'FAILED'}")
+    if result['info'].get('total_estimated_cost'):
+        print(f"Total Estimated Cost: ${result['info']['total_estimated_cost']:.2f}")
+    if result['errors']:
+        print("\nErrors:")
+        for err in result['errors']:
+            print(f"  - {err}")
+    if result['warnings']:
+        print("\nWarnings:")
+        for wrn in result['warnings']:
+            print(f"  - {wrn}")
+
+def print_ap_plan(plan):
+    print("\nAsset Pack Generation Plan")
+    print("==========================")
+    print(f"Pack ID:     {plan['pack_id']}")
+    print(f"Name:        {plan['name']}")
+    if plan['description']:
+        print(f"Description: {plan['description'].strip()}")
+    print(f"Output Dir:  {plan['output_directory']}")
+    print(f"Provider:    {plan['provider']} ({plan['model']})")
+    print()
+    print(f"Shots:       {plan['total_estimated_requests']}")
+    print(f"Est. Cost:   ${plan['total_estimated_cost']:.2f}")
+    
+    budget = plan['budget']
+    print(f"Budget:      Max {budget.get('max_requests')} requests, ${budget.get('max_estimated_cost_usd'):.2f}")
+    
+    print("\nShots:")
+    for shot in plan['shots']:
+        print(f"  - {shot['id']} -> {shot['filename']}")
+        print(f"    References: {len(shot['references'])}")
+        for i, ref in enumerate(shot['references']):
+            role = ref.get('role', 'general')
+            print(f"      [{role.upper()}] {ref['path']}")
+        print(f"    Prompt: {shot['prompt'][:100].replace('\n', ' ')}...")
+    print()
+
+def print_ap_status(status):
+    print(f"\nAsset Pack Status: {status['pack_slug']}")
+    print("===================" + "=" * len(status['pack_slug']))
+    if not status['executions']:
+        print("No previous execution attempts found.")
+        return
+
+    for ex in status['executions']:
+        print(f"\nExecution: {ex['execution_id']}")
+        print(f"  Status:    {ex['status'].upper()}")
+        print(f"  Started:   {ex['created_at']}")
+        print(f"  Progress:  {ex['completed_count']}/{ex['total_count']} shots completed")
+        
+        print("\n  Shots:")
+        for s in ex['shots']:
+            cost_str = f"est ${s['estimated_cost']:.2f}"
+            if s['actual_cost'] > 0:
+                cost_str += f", actual ${s['actual_cost']:.2f}"
+            
+            print(f"    - {s['shot_id']:<15} {s['status'].upper():<12} (Job {s['job_id']}, {cost_str})")
+            
+            if s['attempts']:
+                attempts = sorted(s['attempts'].values(), key=lambda x: (x['job_id'], x['attempt_number']))
+                att_info = []
+                for a in attempts:
+                    info = f"#{a['attempt_number']}"
+                    # If there are multiple jobs, show which job this attempt belongs to
+                    # (Though usually it's just one job per shot in an execution)
+                    att_info.append(info)
+                print(f"      Attempts: {', '.join(att_info)}")
+                
+            if s['images']:
+                print("      Outputs:")
+                for img in s['images']:
+                    print(f"        + {img}")
 
 def handle_experiment(args):
     if args.subcommand == 'validate':

@@ -1,0 +1,60 @@
+experiment_version: 1
+project: lorelei
+slug: 0005-proxy-tv-portrait
+name: Character Design - Proxy Television Configuration
+description: 'Establish the television head configuration of the Proxy'
+provider: gemini
+model: gemini-3-pro-image
+
+references:
+  - path: assets/references/proxy/front.png
+    label: Original Proxy military configuration
+  - path: assets/references/proxy/three-quarter.png
+    label: Original Proxy mechanical construction
+
+prompt: |
+  Create a photorealistic cinematic portrait of the
+  exact robot depicted in the reference images, with
+  one significant modification.
+
+  Its original military sensor head has been replaced
+  with a compact vintage portable CRT television
+  manufactured in the late 1970s or early 1980s.
+
+  The television has a curved glass screen, physical
+  tuning controls, ventilation slots and a realistic
+  consumer electronics casing.
+
+  The television is securely mounted to the robot's
+  original mechanical neck using a custom fabricated
+  mounting assembly. Visible electrical cables connect
+  the television to the robot's internal machinery.
+
+  The modification appears to have been performed by
+  an ingenious scientist using readily available
+  components in his private laboratory in 1987.
+
+  Preserve the original robot's shoulders, chest armor,
+  mechanical construction, proportions and weathered
+  industrial materials.
+
+  The television replaces the original head entirely.
+  Do not redesign the robot's body.
+
+  The television screen is switched off.
+
+  Medium close-up portrait showing the entire television,
+  its mounting assembly, mechanical neck, shoulders
+  and upper chest.
+
+  Neutral industrial background, realistic mechanical
+  construction, cinematic lighting and authentic
+  1980s practical-effects science fiction aesthetics.
+
+parameters:
+  aspect_ratio: '1:1'
+  image_size: 2K
+
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.5

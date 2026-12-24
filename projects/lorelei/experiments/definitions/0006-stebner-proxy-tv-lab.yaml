@@ -1,0 +1,82 @@
+experiment_version: 1
+project: lorelei
+slug: 0006-stebner-proxy-tv-lab
+name: Scene Test - Stebner and Television Proxy
+description: 'Validate the television configuration in the established laboratory environment'
+provider: gemini
+model: gemini-3-pro-image
+
+references:
+  - path: assets/references/proxy_tv/portrait.jpg
+    label: Authoritative television head identity and mounting configuration
+  - path: assets/references/proxy_tv/three-quarter.jpg
+    label: Authoritative full-body television Proxy configuration
+  - path: assets/references/stebner/happy.jpg
+    label: Authoritative Proxy facial expression appearance
+  - path: assets/references/stebner/three-quarter.jpg
+    label: Authoritative Proxy proportions and mechanical construction
+  - path: experiments/results/0004-stebner-proxy-lab/job-000032/attempt-001/image-001.jpg
+    label: Established laboratory environment, lighting,
+      character scale and cinematic composition.
+      The original military robot head is obsolete for this scene.
+prompt: |
+  Create a photorealistic cinematic still from a science
+  fiction film set in 1987.
+
+  This image contains two distinct characters portrayed
+  by one human actor (Stebner) and one robot actor (Proxy).
+
+  Preserve the exact identities and visual designs of
+  both characters from the supplied reference images.
+
+  The Proxy appears in its television configuration,
+  with its original military sensor head replaced by
+  the vintage woodgrain CRT television shown in the
+  approved reference images.
+
+  Preserve the television's physical tuning controls,
+  curved glass screen, crude steel mounting brackets,
+  oversized bolts, exposed cables and original mechanical
+  neck.
+
+  Do not redesign the robot's mechanical body.
+
+  Dr. Stebner is working at an electronic diagnostic
+  station in his cramped underground laboratory at
+  Gamora Pharmaceuticals.
+
+  Stebner wears his familiar dirty laboratory coat and
+  is concentrating on diagnostic readings displayed on
+  a vintage CRT computer terminal.
+
+  The enormous robot stands beside him, its television
+  head turned slightly toward Stebner.
+
+  The television screen is switched off.
+
+  Stebner appears entirely comfortable in the presence
+  of the towering machine, regarding it as an ordinary
+  piece of equipment rather than a frightening creature.
+
+  Preserve the established laboratory aesthetics:
+  cluttered workbenches, vintage oscilloscopes, CRT
+  computer terminals, exposed electrical cables,
+  industrial fixtures and overhead fluorescent lighting.
+
+  Show both characters occupying the same physical space
+  with convincing relative scale, realistic perspective,
+  contact shadows and consistent environmental lighting.
+
+  Medium-wide cinematic two-shot.
+
+  Authentic 1980s technology, photorealistic practical
+  effects, atmospheric lighting and subtle analog film
+  texture.
+
+parameters:
+  aspect_ratio: '16:9'
+  image_size: 2K
+
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.5

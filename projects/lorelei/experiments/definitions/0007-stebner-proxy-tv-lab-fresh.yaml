@@ -1,0 +1,74 @@
+experiment_version: 1
+project: lorelei
+slug: 0007-stebner-proxy-tv-lab-fresh
+name: Scene Test - Television Proxy Fresh Composition
+description: 'Test independent scene generation using canonical character references'
+provider: gemini
+model: gemini-3-pro-image
+
+references:
+  - path: assets/references/stebner/happy.jpg
+    label: Authoritative facial identity of Dr. Stebner
+
+  - path: assets/references/stebner/three-quarter.jpg
+    label: Authoritative physical appearance of Dr. Stebner
+
+  - path: assets/references/proxy_tv/master.jpg
+    label: Authoritative complete television Proxy character design
+
+prompt: |
+  Create a completely new photorealistic cinematic still
+  from a science fiction film set in 1987.
+
+  This image contains two distinct characters portrayed
+  by one human actor (Stebner) and one robot actor (Proxy).
+
+  Dr. Stebner is working at a cluttered electronic
+  diagnostic station in his underground laboratory at
+  Gamora Pharmaceuticals.
+
+  The approximately eight-foot-tall television-equipped
+  robot stands beside him, watching him work.
+
+  Preserve the identities and appearances of both
+  characters from the supplied reference photographs.
+
+  The robot has the complete mechanical body, articulated
+  claws, exposed machinery and vintage woodgrain CRT
+  television head shown in its full-body reference.
+
+  Preserve the television's mounting brackets, exposed
+  cables and right-side tuning controls.
+
+  The television screen is switched off.
+
+  Stebner wears his familiar dirty laboratory coat and
+  appears entirely comfortable working beside the
+  enormous machine.
+
+  The laboratory is cramped and cluttered with vintage
+  CRT computer terminals, oscilloscopes, workbenches,
+  industrial equipment and overhead fluorescent lights.
+
+  Both characters are physically present in the same
+  three-dimensional environment, photographed through
+  the same camera with consistent perspective, scale,
+  lighting, shadows and depth of field.
+
+  Create an original cinematic composition. Use the
+  supplied photographs to establish character identity,
+  not image composition.
+
+  Wide cinematic two-shot showing both characters from
+  their heads to at least their knees.
+
+  Photorealistic 1980s practical-effects science fiction,
+  atmospheric industrial lighting and subtle film grain.
+
+parameters:
+  aspect_ratio: '16:9'
+  image_size: 2K
+
+budget:
+  max_requests: 1
+  max_estimated_cost_usd: 0.5
